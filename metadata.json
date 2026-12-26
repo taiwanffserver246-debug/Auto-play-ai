@@ -1,0 +1,6 @@
+{
+  "name": "AXION Piano AI",
+  "description": "Roblox Piano sheet parser, floating player controller, key mapper, and Gemini AI notation assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

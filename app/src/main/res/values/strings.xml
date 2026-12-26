@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">AXION Piano AI</string>
+    <string name="accessibility_service_label">AXION Piano Controller</string>
+    <string name="accessibility_service_description">Used only when enabled by you to detect when Roblox Piano opens or closes (for auto-stop safety), read a visible Roblox piano sheet paste box when you explicitly tap Read Box, and dispatch note taps during playback. AXION never monitors unrelated apps or keystrokes.</string>
+    <string name="notification_channel_player">AXION Floating Player</string>
+    <string name="notification_channel_player_desc">Keeps the floating Roblox piano controller active during playback</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_minimize">Minimize</string>
+    <string name="action_close">Close</string>
+    <string name="cd_hero_piano">Futuristic illuminated digital piano keys</string>
+    <string name="cd_ai_wave">Glowing cyan and violet harmonic wave lines</string>
+    <string name="cd_navigate_back">Navigate back</string>
+</resources>
